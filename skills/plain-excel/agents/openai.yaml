@@ -1,0 +1,6 @@
+interface:
+  display_name: "Plain Excel"
+  short_description: "Plain tables with Arial 10 and frozen headers"
+  default_prompt: "Use $plain-excel to create or format this workbook as a plain table."
+policy:
+  allow_implicit_invocation: true

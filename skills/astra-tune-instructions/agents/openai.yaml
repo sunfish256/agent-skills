@@ -1,0 +1,3 @@
+interface:
+  display_name: "Astra Tune Instructions"
+  short_description: "Compare instruction and skill changes against matched tasks"

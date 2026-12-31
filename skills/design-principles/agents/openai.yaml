@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design Principles"
+  short_description: "Resolve design trade-offs using evidence and constraints"
+  default_prompt: "Use $design-principles to compare the options against established requirements and propose a check."

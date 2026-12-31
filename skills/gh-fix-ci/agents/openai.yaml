@@ -1,0 +1,5 @@
+# Modified to omit vendor artwork.
+interface:
+  display_name: "GitHub Fix CI"
+  short_description: "Debug failing GitHub Actions CI"
+  default_prompt: "Inspect failing GitHub Actions checks in this repo, summarize root cause, and propose a focused fix plan."

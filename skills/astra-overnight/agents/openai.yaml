@@ -1,0 +1,3 @@
+interface:
+  display_name: "astra overnight"
+  short_description: "Run bounded trials on request. Review final algorithm results."

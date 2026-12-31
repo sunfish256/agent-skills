@@ -1,0 +1,4 @@
+interface:
+  display_name: "Systematic Debugging"
+  short_description: "Find root causes before attempting fixes"
+  default_prompt: "Use $systematic-debugging to isolate the first divergence, test a cause and verify any requested fix."

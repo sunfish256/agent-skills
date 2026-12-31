@@ -1,0 +1,5 @@
+interface:
+  display_name: "algorithm review"
+  short_description: "Auto-review experiments at design, selection and reporting"
+policy:
+  allow_implicit_invocation: true
